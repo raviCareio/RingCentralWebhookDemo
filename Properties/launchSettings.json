@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "RingCentralWebhookDemo": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7140",
+      "environmentVariables": {
+        "RC_CLIENT_ID": "XWcpsM57J9FaeQa2HDXrI9",
+        "RC_CLIENT_SECRET": "XElHtnOu4XJec4eSOTGswZf5JJeSjSN87ehuZAxChxSX",
+        "RC_SERVER_URL": "https://platform.ringcentral.com",
+        "RC_USER_JWT": "eyJraWQiOiI4NzYyZjU5OGQwNTk0NGRiODZiZjVjYTk3ODA0NzYwOCIsInR5cCI6IkpXVCIsImFsZyI6IlJTMjU2In0.eyJhdWQiOiJodHRwczovL3BsYXRmb3JtLnJpbmdjZW50cmFsLmNvbS9yZXN0YXBpL29hdXRoL3Rva2VuIiwic3ViIjoiNjM5ODk4NzQiLCJpc3MiOiJodHRwczovL3BsYXRmb3JtLnJpbmdjZW50cmFsLmNvbSIsImV4cCI6Mzg5NzgxMjU0MywiaWF0IjoxNzUwMzI4ODk2LCJqdGkiOiJ6d0YyZGVrZlIteTZ0VjBpX0NhR053In0.PlUU74YWAMHnXPFmdP9927y8epo8QD8-RHXxWCF-BWjf_MQJSyQe4GVNl2QPb6CH0oy8T8ypzeyyH3Zc-E4erQLwOlF1wpeSryvDNn9ph8e-VH3j2htQ-xSQIcUixPQnmF1sihnXy6YSz4WckSArAa6HIccSWgq7y3sSZ1EX7KHA3Grk6sk7f6Y0X6vc7VQtt-fUP-PTkuxXuVRFfyTaGIO2o021CJMFYbT9LmvKN3rK-v9mB9hlC2PwNwZdLbboZCXM882fNMrOXQKjeAdWa5h9xBEjOGRVV4R8DM4Z6Idfx3A9gLvZsPCN_FpDES28u1QosQshlBgjBntAU7Yodg"
+      }
+    }
+  }
+}
